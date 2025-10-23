@@ -1,0 +1,10 @@
+torch
+numpy
+scipy
+scikit-learn
+wandb
+networkx
+pandas
+matplotlib
+seaborn
+mne
